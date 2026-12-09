@@ -29,7 +29,7 @@ export function BookTestModal({ open, onClose, result }: BookTestModalProps) {
   if (!open) return null;
 
   const whatsappNumber =
-    process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "") || "918800000000";
+    process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "") || "917303049878";
 
   const whatsappText = encodeURIComponent(
     `Hi Livpure! I'd like to book a free doorstep water TDS test.\n` +
