@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --livpure-blue: #0066cc;
+  --livpure-navy: #003d7a;
+  --livpure-sky: #0ea5e9;
+  --surface: #f4f8fc;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--surface);
+  color: #0f172a;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.35s ease-out both;
+}
